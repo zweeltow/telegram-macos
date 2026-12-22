@@ -1,4 +1,6 @@
 public enum LottieRenderLimits {
+    public static let maximumKeyPathLength = 1024
+    package static let maximumOptionsSize = 1024
     public static let maximumJSONSize = 32 * 1024 * 1024
     public static let maximumInstancesPerConnection = 4096
     public static let maximumSide: Int32 = 16384
